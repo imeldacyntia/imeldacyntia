@@ -70,8 +70,8 @@ Hi, I'm **Imelda Cyntia**, an **Informatics graduate from Universitas Bengkulu**
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imeldacyntia&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imeldacyntia&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imeldacyntia&theme=github_dark" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=imeldacyntia&theme=github_dark" alt="Top Languages" />
 </div>
 
 <div align="center">
